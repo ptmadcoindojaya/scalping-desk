@@ -1,0 +1,6 @@
+{
+  "name": "BBCA Scalping Desk",
+  "description": "Terminal analisis teknikal harian dan kalkulator eksekusi scalping khusus emiten BBCA berbasis data historis OHLCV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
